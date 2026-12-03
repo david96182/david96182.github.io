@@ -5,6 +5,64 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
 
 <BaseLayout title = "Resume">
 
+  <div class="mb-5 flex flex-wrap items-end justify-between gap-3">
+    <div class="text-3xl w-fit font-bold">Experience</div>
+    <div class="text-sm">
+      <a class="link" href="/David_Puerta-CV.pdf">PDF</a>
+      <span class="opacity-40 mx-1">/</span>
+      <a class="link" href="/David_Puerta-CV_ES.pdf" hreflang="es">PDF en español</a>
+    </div>
+  </div>
+
+  <div class="time-line-container mb-10">
+    <TimeLineElement
+      title="Software Engineer"
+      subtitle="Jul 2024 – Present · JobRad GmbH, Remote">
+      <ul class="list-disc ml-4 space-y-1.5">
+        <li>Designed the confidence-scoring engine in the Product Database API (Kotlin, Spring Boot) that matches submitted bikes to catalogue products across brand, model, category, colour, price, size and battery capacity. It handles lookalike models, brand-specific naming and blocklists, is the matching step behind order auto-approval, and is guarded by a baseline dataset so scoring changes cannot regress silently.</li>
+        <li>Built core parts of the same API, including hybrid PostgreSQL search that combines full-text ranking (tsvector, unaccent) with trigram similarity (pg_trgm).</li>
+        <li>Extended the LLM-assisted Product Validation service (Python, FastAPI, React) with company SSO, an auditable validation history, and side-by-side LLM model comparison.</li>
+        <li>Extended order auto-approval in Odoo 16 with per-dealer and per-brand exceptions, skippable rules, German address parsing and product mapping to the product database, covered by Gherkin/Behave end-to-end tests. It now approves about a quarter of all orders end to end, accepting three in four of the orders routed to it.</li>
+        <li>Designed domain-event schemas for order and delivery confirmations in a shared events library, and integrated Odoo as a publisher.</li>
+        <li>Shipped business features end to end: coupons and discounts, refurbished-bike pricing, duplicate serial-number detection with automatic helpdesk tickets, GDPR joint-controller agreements, consistent portal API errors, and accessible, mobile-friendly contract PDFs.</li>
+      </ul>
+      <p class="mt-2 text-sm opacity-70">Kotlin, Spring Boot, Python, FastAPI, Odoo 16, PostgreSQL, React, Docker, Nomad, LLMs</p>
+    </TimeLineElement>
+    <TimeLineElement
+      title="Freelance Developer (part-time)"
+      subtitle="Jan 2023 – Oct 2024 · Remote">
+      <ul class="list-disc ml-4 space-y-1.5">
+        <li>Built Python and Selenium automation bots that cut manual effort by about 70%, designed to stay maintainable as scope grew.</li>
+        <li>Tested more than 30 client web pages for functionality and user-experience issues.</li>
+        <li>Developed and deployed more than 10 responsive pages with Vue.js.</li>
+      </ul>
+    </TimeLineElement>
+    <TimeLineElement
+      title="Python Developer"
+      subtitle="Apr 2022 – Jul 2024 · FutureLink Corporation, Remote">
+      <ul class="list-disc ml-4 space-y-1.5">
+        <li>Built Firefox and Chrome extensions that reached more than 10,000 users.</li>
+        <li>Ported the project from Python 2.7 to 3.8, with the main focus on the unit tests.</li>
+        <li>Designed landing pages for ad campaigns, increasing conversion by about 20%.</li>
+        <li>Launched a Portuguese version of the product, growing user acquisition in Brazil by about 50%.</li>
+        <li>Made the product responsive across devices.</li>
+        <li>Integrated more than 10 third-party APIs.</li>
+        <li>Built admin features that cut time on routine admin tasks by about 25%.</li>
+      </ul>
+      <p class="mt-2 text-sm opacity-70">Python, MySQL, Nginx, Elastic Beanstalk, web2py, Redis, Selenium, JavaScript, uWSGI</p>
+    </TimeLineElement>
+    <TimeLineElement
+      title="Developer (Intern)"
+      subtitle="Jul 2021 – Sep 2022 · Universidad Tecnológica de La Habana, CUJAE">
+      <ul class="list-disc ml-4 space-y-1.5">
+        <li>Co-designed a real-time bot detection system.</li>
+        <li>Built a network-level capture tool that classified human and bot traffic, improving bot detection by about 30%.</li>
+        <li>Rewrote an information-capture algorithm to run in parallel, about 50% faster than the sequential version.</li>
+      </ul>
+      <p class="mt-2 text-sm opacity-70">Python, multiprocessing, Scapy, Pyshark, Wireshark, Docker, Selenium</p>
+    </TimeLineElement>
+  </div>
+
   <div class="mb-5">
     <div class="text-3xl w-full font-bold">Education</div>
   </div>
@@ -12,70 +70,9 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
   <div class="time-line-container grid gap-4 mb-10">
     <TimeLineElement
       title="Software Engineer"
-      subtitle="2018 to 2022 at Universidad Tecnológica de La Habana  'José Antonio Echevarría', CUJAE"
+      subtitle="2018 – 2022 · Universidad Tecnológica de La Habana, CUJAE"
     />
   </div>
-
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Experience</div>
-  </div>
-
-  <div class="time-line-container mb-10">
-    <TimeLineElement
-      title="Software Engineer"
-      subtitle="From july 2024 at JobRad GmbH, Remote">
-      <p>• Maintaining Odoo modules to streamline business processes and improve efficiency.</p>
-      <p>• Contributor to a discount program project, automating coupon generation to encourage user retention through new leasing opportunities.</p>
-    </TimeLineElement>
-    <TimeLineElement
-      title="Freelance Developer"
-      subtitle="From january 2023 to october 2024, Remote">
-      <p>• Created automated bots using Python and Selenium, leading to a remarkable <b>70%</b> reduction in manual effort, significantly enhancing task efficiency and precision.</p> 
-      <p>• Conducted rigorous testing on <b>over 30 web pages</b> to ensure functionality, optimize user experience, and identify and resolve issues, contributing to a more robust and error-free web environment.</p> 
-      <p>• Developed and deployed <b>over 10 responsive web pages</b> using Vue.js, culminating in a <b>20%</b> surge in client satisfaction and elevating user engagement by fostering a more interactive and enjoyable online experience.</p>
-      <p>• Leveraged advanced design patterns to enhance the scalability and maintainability of automated bots, demonstrating a strong understanding of software architecture.</p>
-    </TimeLineElement>
-    <TimeLineElement
-      title="Python Developer"
-      subtitle="From april 2022 to july 2024 at FurureLink Corporation, Remote">
-      <p>• Built web extensions for Firefox and Chrome, expanding user reach and compatibility to reach <b>over 10,000 users</b>, significantly amplifying the project's impact.</p> 
-      <p>• Involved in porting the project source code from Python 2.7 to 3.8, with a primary focus on unit test transition, enhancing efficiency and industry standard compatibility.</p> 
-      <p>• Designed and developed landing pages linked to ads campaigns, leading to an approximately <b>20%</b> increase in conversion rates and fostering user growth.</p> 
-      <p>• Created a new version of the project in Portuguese, boosting the project's market presence in Brazil by <b>50%</b> and significantly increasing user acquisition.</p> 
-      <p>• Collaborated with the team to implement responsive design across the project, resulting in an <b>improved usability rating by 35%</b> on various devices and screen sizes.</p> 
-      <p>• Rigorously tested and seamlessly integrated <b>over 10 third-party APIs</b> into the project, significantly enhancing its capability and broadening its scope to cater to diverse user needs.</p> 
-      <p>• Implemented several admin-page features, improving the efficiency of administrative tasks by around <b>25%</b> through these upgrades.</p>
-      - Skills: Python, Mysql, Backend Development, Nginx, Beanstalk, Api Testing, uWSGI, web2py, Redis, Selenium, Javascript
-    </TimeLineElement>
-    <TimeLineElement
-      title="Developer (Intern)"
-      subtitle="From july 2021 to september 2022 at Universidad Tecnológica de La Habana 'José Antonio Echevarría', CUJAE, Habana, Cuba">
-      <p>• Collaborated with a multidisciplinary team on a Bot Detection research project, encountering transformative experiences that expanded my technical knowledge and skill set.</p> 
-      <p>• Co-designed a real-time bot detection system, enhancing IT infrastructure integrity and security, resulting in a <b>15% reduction</b> in potential security threats.</p> 
-      <p>• Pioneered the creation of a data capture tool, classifying human and bot activities at the network level, enhancing system understanding and aiding in threat detection, leading to a <b>30% improvement</b> in threat detection.</p> 
-      <p>• Implemented a parallel version of an information capture algorithm, successfully enhancing its efficiency by an estimated <b>50%</b> compared to sequential variants.</p> 
-      - Skills: Python, Multiprocessing, Bot detection, Parallel Programming, Networking, Cybersecurity, Docker, Wireshark, Scapy, Pyshark, Selenium
-    </TimeLineElement>
-  </div>
-
-  <div class="mb-5">
-    <div class="text-3xl w-full font-bold">Certifications</div>
-  </div>
-
-  <ul class="list-disc mx-6 mb-10 grid gap-2">
-    <li>
-      <a href="https://www.efset.org/cert/UbdZ1K" target="_blank"> EF SET English Certificate 70/100 (C1 Advanced)</a>
-    </li>
-    <li>
-      <a href="https://www.testdome.com/certificates/6e7ccf8439eb441ea674ae61112c3f29" target="_blank"> Docker - TestDome Certificate</a>
-    </li>
-    <li>
-      <a href="https://www.hackerrank.com/certificates/d196117eaf10" target="_blank"> Python (Basic) - HackerRank</a>
-    </li>
-    <li>
-      <a href="https://www.hackerrank.com/certificates/90cdf85a3624" target="_blank"> SQL (Advanced) - HackerRank</a>
-    </li>
-  </ul>
 
   <div class="mb-5">
     <div class="text-3xl w-full font-bold">Skills</div>
@@ -83,17 +80,40 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
 
   <ul class="list-disc mx-6 mb-10 grid gap-2">
     <li>
-      <p><b>Languages & Frameworks</b>: Python, JavaScript, Java, HTML, CSS, Flask, Django, Vue.js, Node.js, web2py, Odoo</p>
+      <p><b>Languages</b>: Python, Kotlin, TypeScript, JavaScript, SQL, Java</p>
     </li>
     <li>
-      <p><b>Databases</b>: PostgreSQL, MySQL, MongoDB, MariaDB</p> 
+      <p><b>Backend</b>: FastAPI, Spring Boot, Odoo, Django, REST APIs, domain events</p>
     </li>
     <li>
-      <p><b>Tools & Technologies</b>: Docker, Postman, Selenium, Ansible, Jenkins, Nginx, Git, GitHub, UML, Bash, Bootstrap</p> 
+      <p><b>Data</b>: PostgreSQL (full-text, pg_trgm, pgvector), MySQL, Redis</p>
     </li>
     <li>
-      <p><b>Specializations</b>: Design Patterns, Parallel Programming, Cybersecurity, API Testing, Backend Development</p> 
+      <p><b>AI</b>: LLM-assisted validation, RAG, evaluation harnesses, LiteLLM</p>
+    </li>
+    <li>
+      <p><b>Platform</b>: Docker, Nomad, GitHub Actions, SonarQube, Nginx</p>
+    </li>
+    <li>
+      <p><b>Frontend</b>: React, Vue.js</p>
+    </li>
+    <li>
+      <p><b>Testing</b>: Behave/BDD, baseline regression datasets, Selenium</p>
+    </li>
+    <li>
+      <p><b>Tools I work with</b>: Claude, OpenCode, Pi, Orca</p>
     </li>
   </ul>
-  
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Languages &amp; certificates</div>
+  </div>
+
+  <ul class="list-disc mx-6 mb-10 grid gap-2">
+    <li>Spanish (native) · English, EF SET 70/100 (C1 Advanced) — <a class="link" href="https://www.efset.org/cert/UbdZ1K" target="_blank">certificate</a></li>
+    <li><a class="link" href="https://www.testdome.com/certificates/6e7ccf8439eb441ea674ae61112c3f29" target="_blank">Docker — TestDome</a></li>
+    <li><a class="link" href="https://www.hackerrank.com/certificates/90cdf85a3624" target="_blank">SQL (Advanced) — HackerRank</a></li>
+    <li><a class="link" href="https://www.hackerrank.com/certificates/d196117eaf10" target="_blank">Python (Basic) — HackerRank</a></li>
+  </ul>
+
 </BaseLayout>

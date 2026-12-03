@@ -9,6 +9,15 @@ import HorizontalCard from "../components/HorizontalCard.astro";
   </div>
 
   <HorizontalCard
+    title="Cribrix"
+    img="/cribrix.jpg"
+    desc="A precision-first RAG orchestrator. It filters before it generates and verifies before it answers: a fast, typed decision model (Jev) gates routing, retrieval triage and answer verification, so the LLM is never called when the corpus does not support an answer. On a 62-question labelled set it refused all 22 unanswerable questions and returned the required facts for all 34 answerable ones; naive RAG with the same corpus and generator answered 4 unanswerable questions anyway. The evaluation replays recorded model calls, is reproducible offline, and gates CI."
+    url="https://github.com/david96182/cribrix"
+    tags={['python', 'fastapi', 'rag', 'pgvector', 'llm', 'evaluation']}
+  />
+  <div class="divider my-0"></div>
+
+  <HorizontalCard
     title="Ninjemail"
     img="/ninjemail.png"
     desc="Python library designed for automating email account creation. It provides a seamless way to create multiple email accounts with ease, supporting popular email providers. Built with Python, Selenium, and web scraping techniques, Ninjemail simplifies the account creation process for testing purposes or personal projects."

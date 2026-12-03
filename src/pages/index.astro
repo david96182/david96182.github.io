@@ -5,19 +5,40 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout>
 
-    <div class="pb-12 mt-5 mb-20">
-      <div class="text-xl py-1">Hey there 👋</div>
-      <div class="text-5xl font-bold">I'm David Puerta</div>
+    <div class="pb-12 mt-5 mb-8">
+      <div class="text-5xl font-bold mt-2">David Puerta</div>
       <div class="text-3xl py-3 font-bold">Software Engineer</div>
-      <div class="mt-1 mb-4">
-        <a class="btn" href="mailto:contact.puertadavid96182@gmail.com" target="_blank"> Let's connect!</a>
-        <a href="https://drive.google.com/file/d/1dl7hZNNz1zshv0QEtriQS64zLL8JFrnr/view?usp=sharing" target="_blank" class="btn btn-outline ml-5"> Get resume</a>
+      <div class="mt-1 mb-6">
+        <a class="btn" href="mailto:puertadavid96182@gmail.com">Let's connect</a>
+        <a href="/David_Puerta-CV.pdf" class="btn btn-outline ml-3">Resume</a>
+        <a href="/David_Puerta-CV_ES.pdf" class="btn btn-ghost ml-1" hreflang="es" aria-label="Resume in Spanish (PDF)" title="Currículum en español">ES</a>
       </div>
-      <div class="py-2">
-        <text class="text-lg">
-          I'm a Software Engineer specializing in backend development with Python. I'm passionate about transforming ideas into elegant lines of code and driving innovation in every project. When I'm not immersed in writing code, you'll often find me rocking out to the beats of Rock Music or diving into immersive video game worlds. Join me on this journey beyond algorithms, where every project becomes a canvas for innovation. Let's connect and discuss how we can bring your ideas to life through the power of software engineering.
-        </text
-        >
+      <p class="text-lg leading-relaxed max-w-3xl">
+        I'm a backend engineer with 5+ years of experience, building production systems in Python and Kotlin. At JobRad I design and build the services behind product matching, catalogue search and order automation, which now approves about a quarter of all orders end to end. It's the kind of work where the hard part is getting the details right, and where a wrong match costs more than no match.
+      </p>
+      <p class="text-lg leading-relaxed max-w-3xl mt-4">
+        My focus is increasingly AI engineering: LLM-assisted validation, retrieval, agents, and evaluation. I care about systems that are measurable and know when not to answer; <a class="link" href="https://github.com/david96182/cribrix">Cribrix</a> is my take on that for RAG. I'm also interested in security, which is where my earlier work started, and especially where it meets AI: prompt injection, data leakage, and how much autonomy agents should really get.
+      </p>
+      <p class="text-lg leading-relaxed max-w-3xl mt-4">
+        Away from the editor I'm usually listening to rock or in the middle of a game.
+      </p>
+
+      <div class="mt-8 grid gap-3 sm:grid-cols-3">
+        <div class="rounded-lg border border-base-300 px-4 py-3">
+          <div class="text-xs uppercase tracking-wide opacity-60">Now</div>
+          <div class="font-semibold mt-1">JobRad</div>
+          <p class="text-sm mt-1 opacity-80">Product matching and hybrid catalogue search behind order auto-approval: about a quarter of all orders now approved end to end. Kotlin, Python, Odoo.</p>
+        </div>
+        <div class="rounded-lg border border-base-300 px-4 py-3">
+          <div class="text-xs uppercase tracking-wide opacity-60">Side project</div>
+          <div class="font-semibold mt-1"><a class="link link-hover" href="https://github.com/david96182/cribrix">Cribrix</a></div>
+          <p class="text-sm mt-1 opacity-80">Precision-first RAG: 22/22 unanswerable questions refused, 34/34 answerable ones correct, with a reproducible, CI-gated evaluation.</p>
+        </div>
+        <div class="rounded-lg border border-base-300 px-4 py-3">
+          <div class="text-xs uppercase tracking-wide opacity-60">Stack</div>
+          <div class="font-semibold mt-1">Python · Kotlin</div>
+          <p class="text-sm mt-1 opacity-80">FastAPI, Spring Boot, PostgreSQL, React, Docker. LLMs where they earn their place.</p>
+        </div>
       </div>
     </div>
 </BaseLayout>
